@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículo SEED-PR | Matemática - 1º Ano</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <span class="badge">SEED-PR • ENSINO FUNDAMENTAL</span>
+    <h1>Currículo de Matemática — 1º Ano</h1>
+    <p>Organização das unidades temáticas, objetos de conhecimento e habilidades alinhadas à BNCC e ao Referencial Curricular do Paraná.</p>
+    <div class="header-links">
+      <a href="https://referencialcurriculardoparana.pr.gov.br" target="_blank" rel="noopener">Referencial Curricular PR</a>
+      <a href="https://referencialcurriculardoparanaemfoco.pr.gov.br" target="_blank" rel="noopener">Referencial em Foco</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Controles de Filtro e Pesquisa -->
+    <section class="controls">
+      <input type="text" id="searchInput" class="search-box" placeholder="Buscar por conteúdo (ex: adição, calendário, moedas) ou código BNCC (ex: EF01MA06)...">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Todas as Unidades</button>
+        <button class="filter-btn" data-filter="numeros">Números e Álgebra</button>
+        <button class="filter-btn" data-filter="geometrias">Geometrias</button>
+        <button class="filter-btn" data-filter="grandezas">Grandezas e Medidas</button>
+        <button class="filter-btn" data-filter="estatistica">Tratamento da Informação</button>
+      </div>
+    </section>
+
+    <!-- Cards das Unidades Temáticas -->
+    <section class="grid" id="cardsContainer">
+      
+      <!-- Unidade 1 -->
+      <article class="card" data-unit="numeros">
+        <h2>Números e Álgebra</h2>
+        <div class="topic-item">
+          <p>Números naturais, contagem até 100 e números ordinais.</p>
+          <div class="bncc-tags">
+            <span class="tag">EF01MA01</span>
+            <span class="tag">EF01MA02</span>
+            <span class="tag">EF01MA03</span>
+            <span class="tag">EF01MA04</span>
+            <span class="tag">EF01MA05</span>
+          </div>
+        </div>
+        <div class="topic-item">
+          <p>Comparação de quantidades e números de até duas ordens.</p>
+          <div class="bncc-tags">
+            <span class="tag">EF01MA04</span>
+            <span class="tag">EF01MA05</span>
+          </div>
+        </div>
+        <div class="topic-item">
+          <p>Adição e subtração com os sentidos de juntar, acrescentar, separar e retirar, com apoio de materiais manipuláveis e registros pessoais.</p>
+          <div class="bncc-tags">
+            <span class="tag">EF01MA06</span>
+            <span class="tag">EF01MA07</span>
+            <span class="tag">EF01MA08</span>
+          </div>
+        </div>
+        <div class="topic-item">
+          <p>Padrões e sequências numéricas e não numéricas.</p>
+          <div class="bncc-tags">
+            <span class="tag">EF01MA09</span>
+            <span class="tag">EF01MA10</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Unidade 2 -->
+      <article class="card" data-unit="geometrias">
+        <h2>Geometrias</h2>
+        <div class="topic-item">
+          <p>Localização espacial e pontos de referência.</p>
+          <div class="bncc-tags">
+            <span class="tag">EF01MA11</span>
+            <span class="tag">EF01MA12</span>
+          </div>
+        </div>
+        <div class="topic-item">
+          <p>Figuras geométricas espaciais e planas.</p>
+          <div class="bncc-tags">
+            <span class="tag">EF01MA13</span>
+            <span class="tag">EF01MA14</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Unidade 3 -->
+      <article class="card" data-unit="grandezas">
+        <h2>Grandezas e Medidas</h2>
+        <div class="topic-item">
+          <p>Medidas de comprimento, massa e capacidade.</p>
+          <div class="bncc-tags">
+            <span class="tag">EF01MA15</span>
+          </div>
+        </div>
+        <div class="topic-item">
+          <p>Medidas de tempo e uso do calendário.</p>
+          <div class="bncc-tags">
+            <span class="tag">EF01MA16</span>
+            <span class="tag">EF01MA17</span>
+            <span class="tag">EF01MA18</span>
+          </div>
+        </div>
+        <div class="topic-item">
+          <p>Sistema monetário brasileiro (reconhecimento de cédulas e moedas).</p>
+          <div class="bncc-tags">
+            <span class="tag">EF01MA19</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Unidade 4 -->
+      <article class="card" data-unit="estatistica">
+        <h2>Tratamento da Informação</h2>
+        <div class="topic-item">
+          <p>Noções de acaso (eventos prováveis, improváveis ou impossíveis).</p>
+          <div class="bncc-tags">
+            <span class="tag">EF01MA20</span>
+          </div>
+        </div>
+        <div class="topic-item">
+          <p>Coleta, organização de dados, tabelas e gráficos simples.</p>
+          <div class="bncc-tags">
+            <span class="tag">EF01MA21</span>
+            <span class="tag">EF01MA22</span>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Abordagem Pedagógica -->
+    <section class="pedagogy-section">
+      <h2>Abordagem Pedagógica da SEED-PR</h2>
+      <p>O Referencial Curricular do Paraná orienta que o ensino de Matemática nos anos iniciais seja dinâmico, contextualizado e centrado no desenvolvimento do raciocínio lógico da criança.</p>
+      <div class="pedagogy-grid">
+        <div class="pedagogy-pill">Resolução de problemas</div>
+        <div class="pedagogy-pill">Investigação matemática</div>
+        <div class="pedagogy-pill">Jogos e materiais manipuláveis</div>
+        <div class="pedagogy-pill">Etnomatemática</div>
+        <div class="pedagogy-pill">Avaliação formativa contínua</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Material de apoio baseado no Referencial Curricular do Paraná (SEED-PR) • 1º Ano do Ensino Fundamental</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
